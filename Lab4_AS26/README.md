@@ -55,7 +55,6 @@ Naive vs binary for different matrices, exponents and moduli:
 
 ### Benchmark (d = 2 … 32, n = 2^4 … 2^12, m = 10^9 + 7)
 
-![Part B benchmark](./public/partB_benchmark.png)
 
 ![Part B benchmark chart](./public/partB_benchmark_chart.png)
 
